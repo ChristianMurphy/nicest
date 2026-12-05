@@ -1,4 +1,4 @@
-FROM node:6@sha256:72e3854d241d22e0bd35fd64e1ec1a8fddf79ca947dc44ce63e7ce1a29115e55
+FROM node:26@sha256:f5effcf17a0012bce2f6cd1f2d751f194d950c01d32d6969a292e3989dd0d08d
 
 RUN mkdir -p /usr/src/app
 WORKDIR /usr/src/app
